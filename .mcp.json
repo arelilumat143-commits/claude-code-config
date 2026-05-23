@@ -1,0 +1,54 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-filesystem",
+        "D:\\claude code"
+      ]
+    },
+    "thinking": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-sequential-thinking"
+      ]
+    },
+    "sqlite": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-sqlite",
+        "D:\\claude code\\data.db"
+      ]
+    },
+    "websearch": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-tavily"
+      ]
+    },
+    "python": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-python"
+      ]
+    },
+    "browser": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-playwright"
+      ]
+    },
+    "memory": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-memory"
+      ]
+    },
+    "shell": {
+      "command": "npx",
+      "args": [
+        "@modelcontextprotocol/server-shell"
+      ]
+    }
+  }
+}

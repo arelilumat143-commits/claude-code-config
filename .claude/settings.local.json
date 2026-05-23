@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /d /e /f /c)",
+      "Bash(ls -d /mnt/[c-f])",
+      "Bash(wmic logicaldisk *)",
+      "Bash(powershell -Command \"Get-PSDrive -PSProvider FileSystem | Select-Object Name, Root | Format-Table -AutoSize\")",
+      "Read(//d//**)",
+      "Read(//e//**)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Program Files \\(x86\\)/**)",
+      "Read(//c/Users/**)",
+      "Write(//d/**)",
+      "Write(//c/Users/Administrator/Desktop/**)",
+      "Execute(//d/**/*.py)",
+      "Execute(//d/**/*.bat)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "filesystem",
+    "thinking",
+    "sqlite",
+    "websearch",
+    "python",
+    "browser",
+    "memory",
+    "shell"
+  ]
+}
