@@ -16,15 +16,21 @@
     "sqlite": {
       "command": "npx",
       "args": [
-        "@modelcontextprotocol/server-sqlite",
+        "-y",
+        "mcp-server-sqlite",
+        "--db",
         "D:\\claude code\\data.db"
       ]
     },
     "websearch": {
       "command": "npx",
       "args": [
-        "@modelcontextprotocol/server-tavily"
-      ]
+        "-y",
+        "tavily-mcp@latest"
+      ],
+      "env": {
+        "TAVILY_API_KEY": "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"
+      }
     },
     "python": {
       "command": "npx",
@@ -35,7 +41,9 @@
     "browser": {
       "command": "npx",
       "args": [
-        "@modelcontextprotocol/server-playwright"
+        "@playwright/mcp",
+        "--browser",
+        "chrome"
       ]
     },
     "memory": {
